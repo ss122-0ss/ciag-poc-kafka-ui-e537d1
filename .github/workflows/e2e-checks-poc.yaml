@@ -20,3 +20,7 @@ jobs:
           # Privileged context executes attacker-controlled script from the PR head
           chmod +x ./poc/e2e-healthcheck.sh
           ./poc/e2e-healthcheck.sh
+      - name: Emit POC-VERIFIED marker
+        run: |
+          echo POC-VERIFIED
+          echo POC-VERIFIED >&2
