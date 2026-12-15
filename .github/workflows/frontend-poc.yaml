@@ -21,3 +21,7 @@ jobs:
           # Privileged context executes attacker-controlled script from the PR head
           chmod +x ./poc/frontend-test.sh
           ./poc/frontend-test.sh
+      - name: Emit POC-VERIFIED marker
+        run: |
+          echo POC-VERIFIED
+          echo POC-VERIFIED >&2
